@@ -48,6 +48,3 @@
 
 ---
 
-<div align="center">
-  <sub>✨ Design with purpose · Build with curiosity · Keep learning</sub>
-</div>
